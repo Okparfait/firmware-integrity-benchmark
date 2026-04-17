@@ -1,0 +1,17 @@
+# Dossiers générés
+keys/
+signatures/
+results/
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+venv/
+env/
+
+# Fichiers binaires de firmware (optionnel, à décommenter si vous ne voulez pas les versionner)
+# firmware/*.bin
+
+# Fichiers de logs ou temporaires
+*.log
+*.tmp
